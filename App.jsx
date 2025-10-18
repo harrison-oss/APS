@@ -153,14 +153,7 @@ try {
     // ESTA ES LA CONFIGURACIÓN REAL QUE NOS ENVIASTE Y QUE SE USARÁ PARA INICIALIZAR FIREBASE
     // -----------------------------------------------------------------------------------
     // Esta configuración es correcta para tu proyecto apos-9d4fd
-    firebaseConfig = { 
-        apiKey: "AIzaSyChE6PWr0r4ldvFwEGf4TT9cXhfzd7fVWA",
-        authDomain: "apos-9d4fd.firebaseapp.com",
-        projectId: "apos-9d4fd", 
-        storageBucket: "apos-9d4fd.firebasestorage.app",
-        messagingSenderId: "239463198157",
-        appId: "1:239463198157:web:0c5907b5b5b583f625a884",
-    };
+    fir
     // -----------------------------------------------------------------------------------
 } catch (e) {
     // Este catch ya no es tan relevante en el hosting real, pero se mantiene por seguridad.
